@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `external-dns-app` and `kyverno-policies-dx`.
 - Migrate build system to ABS.
 - Update golang.org/x/net to v0.62.0 (giantswarm/apptest#529)
+- Update golang.org/x/net to v0.65.0 (giantswarm/apptest#552)
 
 ### Fixed
 
